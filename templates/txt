@@ -1,0 +1,4 @@
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/Shubhankar-25/CC_practicle_exam.git
+git push -u origin main
